@@ -1,13 +1,33 @@
-# Bengali Synced Lyrics (LRCLIB Contributions)
+# 🎵 Bengali Synced Lyrics — Automated AI Pipeline
 
-A public archive of time-synced `.lrc` lyric files I have manually synced using **LRCGET** and contributed to the open-source [LRCLIB](https://lrclib.net/) database.
+![Automated Pipeline](https://img.shields.io/badge/Pipeline-Fully%20Automated-2ea44f?style=flat-square)
+![AI Alignment](https://img.shields.io/badge/AI%20Sync-Meta%20MMS__FA%20(CUDA)-76b900?style=flat-square)
+![Agent](https://img.shields.io/badge/Trigger-AnythingLLM%20%40agent-0969da?style=flat-square)
+![LRCLIB](https://img.shields.io/badge/Published%20to-LRCLIB%20API-ff69b4?style=flat-square)
 
-## Contributed Tracks
+A curated archive of timestamped `.lrc` synced lyrics for Bengali songs—**generated, aligned, published, and archived by a custom local-first AI automation pipeline I built from scratch.**
 
-| Song | Artist | Album | LRC File | LRCLIB Link |
-| :--- | :--- | :--- | :--- | :--- |
-| Boba Tunnel | Anupam Roy | Chotushkone | [Download `.lrc`](./lyrics/Boba%20Tunnel%20-%20Anupam%20Roy.lrc) | [View on LRCLIB](https://lrclib.net/api/search?q=Boba%20Tunnel%20Anupam%20Roy) |
+---
 
-## How to Use
-- **Streaming / Rainmeter:** All tracks listed above are published to LRCLIB and sync automatically in LRCLIB-compatible players.
-- **Offline Players:** Click **Download `.lrc`**, place the file in the same folder as your audio track, and match the filename.
+## ⚙️ How My Automated System Works
+
+Every entry in this repository is produced end-to-end from a single local agent command (`@agent log <Song>, <Artist>`):
+
+1. **Agent Orchestration (AnythingLLM):** A custom Node.js agent skill triggers the local Python pipeline directly from chat.
+2. **Studio Metadata & Audio Verification:** Queries official studio metadata and duration, then pulls matching studio audio via `yt-dlp` and `FFmpeg` (filtering out live/music-video intros).
+3. **GPU Forced Alignment (Local AI):** Normalizes Bengali script with `uroman` and runs **Meta's MMS Forced Aligner (`MMS_FA`)** on a local NVIDIA RTX 3050 GPU to lock timestamps to exact vocal onsets.
+4. **Direct LRCLIB API Publishing:** Solves LRCLIB's SHA-256 Proof-of-Work challenge automatically and publishes via `/api/publish`, making lyrics instantly live for Rainmeter, LRCGET, and desktop players.
+5. **Automated GitHub Sync:** Archives only the clean `.lrc` file into `lyrics/`, updates the table below, and commits & pushes automatically (no copyrighted audio is ever stored or uploaded).
+
+---
+
+## 📜 Synced Lyrics Index
+
+| Song | Artist | Album | Lyrics |
+| :--- | :--- | :--- | :--- |
+| Boba Tunnel | Anupam Roy | Chotushkone | [Download `.lrc`](lyrics/Boba%20Tunnel%20-%20Anupam%20Roy.lrc) |
+
+---
+
+## 🎧 Compatibility & Note
+All `.lrc` files use standard UTF-8 encoding with `[mm:ss.xx]` timestamps and work out of the box with **Rainmeter (`SyncedLyrics`)**, **LRCGET**, **MusicBee**, **Foobar2000**, and any LRCLIB-powered player.
