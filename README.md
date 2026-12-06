@@ -26,6 +26,7 @@ Every entry in this repository is produced end-to-end from a single local agent 
 | Song | Artist | Album | Lyrics |
 | :--- | :--- | :--- | :--- |
 | Boba Tunnel | Anupam Roy | Chotushkone | [Download `.lrc`](lyrics/Boba%20Tunnel%20-%20Anupam%20Roy.lrc) |
+| Ek Minute Er Chumu | Debraj Bhattacharya, Hooligaanism & Anirban Bhattacharya | Ek Minute Er Chumu - Single | [Download `.lrc`](lyrics/Ek%20Minute%20Er%20Chumu%20-%20Debraj%20Bhattacharya%2C%20Hooligaanism%20%26%20Anirban%20Bhattacharya.lrc) |
 
 ---
 
