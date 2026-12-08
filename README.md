@@ -29,6 +29,7 @@ Every entry in this repository is produced end-to-end from a single local agent 
 | Ek Minute Er Chumu | Debraj Bhattacharya, Hooligaanism & Anirban Bhattacharya | Ek Minute Er Chumu - Single | [Download `.lrc`](lyrics/Ek%20Minute%20Er%20Chumu%20-%20Debraj%20Bhattacharya%2C%20Hooligaanism%20%26%20Anirban%20Bhattacharya.lrc) |
 | Bodlabe Gotipath | Hooligaanism, Subhadeep Guha, Anirban Bhattacharya, Debraj Bhattacharya | Bodlabe Gotipath | [Download `.lrc`](lyrics/Bodlabe%20Gotipath%20-%20Hooligaanism%2C%20Subhadeep%20Guha%2C%20Anirban%20Bhattacharya%2C%20Debraj%20Bhattacharya.lrc) |
 | Pujar Gaan (From "Hooligaanism") | Hooligaanism, Anirban Bhattacharya, Subhadeep Guha, Debraj Bhattacharya | Pujar Gaan (From "Hooligaanism") | [Download `.lrc`](lyrics/Pujar%20Gaan%20%28From%20Hooligaanism%29%20-%20Hooligaanism%2C%20Anirban%20Bhattacharya%2C%20Subhadeep%20Guha%2C%20Debraj%20Bhattacharya.lrc) |
+| Nithur Monohor | Ishaan | Nithur Monohor | [Download `.lrc`](lyrics/Nithur%20Monohor%20-%20Ishaan.lrc) |
 
 ---
 
