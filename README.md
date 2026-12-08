@@ -33,6 +33,7 @@ Every entry in this repository is produced end-to-end from a single local agent 
 | Maa | Anirban Bhattacharya, Debraj Bhattacharya, Subhadeep Guha, Hooligaanism | Maa | [Download `.lrc`](lyrics/Maa%20-%20Anirban%20Bhattacharya%2C%20Debraj%20Bhattacharya%2C%20Subhadeep%20Guha%2C%20Hooligaanism.lrc) |
 | Ashtami Te Tomar Paray | Chirkut, Debayan Banerjee, Srijita Mitra, Subham Mitra | Ashtami Te Tomar Paray | [Download `.lrc`](lyrics/Ashtami%20Te%20Tomar%20Paray%20-%20Chirkut%2C%20Debayan%20Banerjee%2C%20Srijita%20Mitra%2C%20Subham%20Mitra.lrc) |
 | Trendy Gaaner Story | Chirkut, Debayan Banerjee, Srijita Mitra, Subham Mitra | Trendy Gaaner Story | [Download `.lrc`](lyrics/Trendy%20Gaaner%20Story%20-%20Chirkut%2C%20Debayan%20Banerjee%2C%20Srijita%20Mitra%2C%20Subham%20Mitra.lrc) |
+| E Molat E Rajyopat | E Molat E Rajyopat | E Molat E Rajyopat | [Download `.lrc`](lyrics/E%20Molat%20E%20Rajyopat%20-%20E%20Molat%20E%20Rajyopat.lrc) |
 
 ---
 
