@@ -35,6 +35,7 @@ Every entry in this repository is produced end-to-end from a single local agent 
 | Trendy Gaaner Story | Chirkut, Debayan Banerjee, Srijita Mitra, Subham Mitra | Trendy Gaaner Story | [Download `.lrc`](lyrics/Trendy%20Gaaner%20Story%20-%20Chirkut%2C%20Debayan%20Banerjee%2C%20Srijita%20Mitra%2C%20Subham%20Mitra.lrc) |
 | E Molat E Rajyopat | Debayan Banerjee, Srijita Mitra, Pralay Sarkar | E Molat E Rajyopat | [Download `.lrc`](lyrics/E%20Molat%20E%20Rajyopat%20-%20E%20Molat%20E%20Rajyopat.lrc) |
 | Tor Sudhu Tor | Rupak Tiary, June Das | DeSu7 (Original Motion Picture Soundtrack) | [Download `.lrc`](lyrics/Tor%20Sudhu%20Tor%20-%20Rupak%20Tiary%2C%20June%20Das.lrc) |
+| Tomar Ghore Bosot Kore | Rishi Panda | Tomar Ghore Bosot Kore | [Download `.lrc`](lyrics/Tomar%20Ghore%20Bosot%20Kore%20-%20Rishi%20Panda.lrc) |
 
 ---
 
