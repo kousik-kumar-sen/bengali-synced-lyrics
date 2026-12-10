@@ -38,6 +38,7 @@ Every entry in this repository is produced end-to-end from a single local agent 
 | Tomar Ghore Bosot Kore | Rishi Panda | Tomar Ghore Bosot Kore | [Download `.lrc`](lyrics/Tomar%20Ghore%20Bosot%20Kore%20-%20Rishi%20Panda.lrc) |
 | HARE KRISHNA | Fakira | HARE KRISHNA | [Download `.lrc`](lyrics/HARE%20KRISHNA%20-%20Fakira.lrc) |
 | Pehli Pehli Baar Mohabbat Ki Hai (From "Sirf Tum") | Kumar Sanu, Alka Yagnik | 90S Love Songs | [Download `.lrc`](lyrics/Pehli%20Pehli%20Baar%20Mohabbat%20Ki%20Hai%20%28From%20Sirf%20Tum%29%20-%20Kumar%20Sanu%2C%20Alka%20Yagnik.lrc) |
+| Tomorrow Is Mine (From "Panchayat Season 5") | Anurag Saikia, Abdon Mech | Panchayat Season 5 (Music from the Series) | [Download `.lrc`](lyrics/Tomorrow%20Is%20Mine%20%28From%20Panchayat%20Season%205%29%20-%20Anurag%20Saikia%2C%20Abdon%20Mech.lrc) |
 
 ---
 
