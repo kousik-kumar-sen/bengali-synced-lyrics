@@ -1,11 +1,11 @@
-# 🎵 Bengali Synced Lyrics — Automated AI Pipeline
+# 🎵 Synced Lyrics Archive — Automated AI Pipeline
 
 ![Automated Pipeline](https://img.shields.io/badge/Pipeline-Fully%20Automated-2ea44f?style=flat-square)
 ![AI Alignment](https://img.shields.io/badge/AI%20Sync-Meta%20MMS__FA%20(CUDA)-76b900?style=flat-square)
 ![Agent](https://img.shields.io/badge/Trigger-AnythingLLM%20%40agent-0969da?style=flat-square)
 ![LRCLIB](https://img.shields.io/badge/Published%20to-LRCLIB%20API-ff69b4?style=flat-square)
 
-A curated archive of timestamped `.lrc` synced lyrics for Bengali songs—**generated, aligned, published, and archived by a custom local-first AI automation pipeline I built from scratch.**
+A curated archive of timestamped `.lrc` synced lyrics for Bengali, Hindi, and multilingual songs—**generated, aligned, published, and archived by a custom local-first AI automation pipeline I built from scratch.**
 
 ---
 
@@ -15,7 +15,7 @@ Every entry in this repository is produced end-to-end from a single local agent 
 
 1. **Agent Orchestration (AnythingLLM):** A custom Node.js agent skill triggers the local Python pipeline directly from chat.
 2. **Studio Metadata & Audio Verification:** Queries official studio metadata and duration, then pulls matching studio audio via `yt-dlp` and `FFmpeg` (filtering out live/music-video intros).
-3. **GPU Forced Alignment (Local AI):** Normalizes Bengali script with `uroman` and runs **Meta's MMS Forced Aligner (`MMS_FA`)** on a local NVIDIA RTX 3050 GPU to lock timestamps to exact vocal onsets.
+3. **GPU Forced Alignment (Local AI):** Normalizes Bengali, Devanagari, and multilingual scripts with `uroman` and runs **Meta's MMS Forced Aligner (`MMS_FA`)** on a local NVIDIA RTX 3050 GPU to lock timestamps to exact vocal onsets.
 4. **Direct LRCLIB API Publishing:** Solves LRCLIB's SHA-256 Proof-of-Work challenge automatically and publishes via `/api/publish`, making lyrics instantly live for Rainmeter, LRCGET, and desktop players.
 5. **Automated GitHub Sync:** Archives only the clean `.lrc` file into `lyrics/`, updates the table below, and commits & pushes automatically (no copyrighted audio is ever stored or uploaded).
 
